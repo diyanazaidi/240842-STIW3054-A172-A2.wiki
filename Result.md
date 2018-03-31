@@ -180,4 +180,4 @@ Number of characters - other		 |     53
 | 'y' |      17 |
 | 'z' |      28 |
 
-Running program = 0.522972877 seconds
+Running program = 0.559790808 seconds
