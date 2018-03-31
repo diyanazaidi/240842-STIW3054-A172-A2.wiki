@@ -1,1 +1,1 @@
-## `FORMULA`
+## `Formula for applied statistic`
