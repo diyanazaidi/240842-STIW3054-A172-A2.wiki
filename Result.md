@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Asignment 2 - STIW3054 A172 - 240842 
 
 ## Analyse data from list of students 
@@ -181,3 +182,6 @@ Number of characters - other		 |     53
 | 'z' |      28 |
 
 `Complete calculation execution = 1.167457895 seconds`
+=======
+.
+>>>>>>> 23fbc3bada7ffff5139657ef71cb25c1deeb7283
