@@ -1,3 +1,3 @@
 ## `UML Class Diagram`
 
-![uml](https://i.imgur.com/Bnfiiw1.gif)
+![UML](https://i.imgur.com/v1DNUi6.png)
