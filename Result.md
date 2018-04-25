@@ -180,4 +180,4 @@ Number of characters - other		 |     53
 | 'y' |      17 |
 | 'z' |      28 |
 
-`Complete calculation execution = 1.162738399 seconds`
+`Complete calculation execution = 0.575860131 seconds`
